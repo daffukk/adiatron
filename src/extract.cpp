@@ -17,6 +17,7 @@ namespace fs = std::filesystem;
 
   if(sodium_init() != 0) {
     std::cerr << "Error sodium\n";
+    return -1;
   }
 
 

@@ -14,6 +14,7 @@
 int list(const Config& cfg) {
   if(sodium_init() != 0) {
     std::cerr << "Error sodium\n";
+    return -1;
   }
 
   OpenedArchive archive;

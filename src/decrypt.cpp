@@ -155,6 +155,7 @@ bool decryptEntryMeta(std::istream& archive, const unsigned char* streamKey,
 int decrypt(const Config& cfg) {
   if(sodium_init() != 0) {
     std::cerr << "Error sodium\n";
+    return -1;
   }
 
 
