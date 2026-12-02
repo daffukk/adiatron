@@ -112,7 +112,7 @@ Config parseArgs(int argc, char** argv) {
     }
   }
 
-  bool isWriteMode = cfg.mode != "encrypt" || cfg.mode != "add";
+  bool isWriteMode = cfg.mode == "encrypt" || cfg.mode == "add";
   if(cfg.noDupCheck && !isWriteMode)
     throw std::runtime_error("--no-dup-check only works with add or encrypt modes");
   if((cfg.recordFtime || cfg.recordAtime) && !isWriteMode)
